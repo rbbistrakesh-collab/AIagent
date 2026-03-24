@@ -23,7 +23,7 @@ def main():
     model=ChatOpenAI(temperature=0)
     tools=[calculator,say_hello]
     agent_executer=create_react_agent(model,tools)
-    print("hi this my agent ask anything in text. to exit type 'exit' or 'quit'")
+    print("hi this Rakesh agent ask anything in text. to exit type 'exit' or 'quit'")
     print("you can ask me to perform calculations or greet you by name.")
     
     while True:
